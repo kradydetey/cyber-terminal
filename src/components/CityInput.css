@@ -1,0 +1,80 @@
+.city-input-form {
+  margin-bottom: 30px;
+}
+
+.input-line {
+  color: #00ff41;
+  margin-bottom: 15px;
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+.command {
+  margin-left: 10px;
+  color: #ffffff;
+}
+
+.input-field-container {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 10px;
+}
+
+.input-prompt {
+  color: #00ff41;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.city-input {
+  flex: 1;
+  background: none;
+  border: none;
+  border-bottom: 2px solid #00ff41;
+  color: #00ff41;
+  font-family: 'Courier New', monospace;
+  font-size: 24px;
+  padding: 5px 0;
+  outline: none;
+}
+
+.city-input:focus {
+  border-bottom-color: #ffffff;
+}
+
+.city-input::placeholder {
+  color: #00ff41;
+  opacity: 0.3;
+}
+
+.city-input:disabled {
+  opacity: 0.5;
+}
+
+.submit-btn {
+  background: none;
+  border: 2px solid #00ff41;
+  color: #00ff41;
+  padding: 8px 20px;
+  font-family: 'Courier New', monospace;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.submit-btn:hover:not(:disabled) {
+  background-color: #00ff41;
+  color: #0a0a0a;
+}
+
+.submit-btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.input-hint {
+  color: #00ff41;
+  font-size: 12px;
+  opacity: 0.5;
+}
