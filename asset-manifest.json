@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/cyber-terminal/static/css/main.0d0fb5ea.css",
+    "main.js": "/cyber-terminal/static/js/main.398c0338.js",
+    "index.html": "/cyber-terminal/index.html",
+    "main.0d0fb5ea.css.map": "/cyber-terminal/static/css/main.0d0fb5ea.css.map",
+    "main.398c0338.js.map": "/cyber-terminal/static/js/main.398c0338.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0d0fb5ea.css",
+    "static/js/main.398c0338.js"
+  ]
+}
